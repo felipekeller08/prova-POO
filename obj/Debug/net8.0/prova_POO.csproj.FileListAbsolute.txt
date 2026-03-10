@@ -1,0 +1,14 @@
+C:\Users\452114624\Documents\c#\prova_POO\bin\Debug\net8.0\prova_POO.exe
+C:\Users\452114624\Documents\c#\prova_POO\bin\Debug\net8.0\prova_POO.deps.json
+C:\Users\452114624\Documents\c#\prova_POO\bin\Debug\net8.0\prova_POO.runtimeconfig.json
+C:\Users\452114624\Documents\c#\prova_POO\bin\Debug\net8.0\prova_POO.dll
+C:\Users\452114624\Documents\c#\prova_POO\bin\Debug\net8.0\prova_POO.pdb
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.AssemblyInfoInputs.cache
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.AssemblyInfo.cs
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.csproj.CoreCompileInputs.cache
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.dll
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\refint\prova_POO.dll
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.pdb
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\prova_POO.genruntimeconfig.cache
+C:\Users\452114624\Documents\c#\prova_POO\obj\Debug\net8.0\ref\prova_POO.dll

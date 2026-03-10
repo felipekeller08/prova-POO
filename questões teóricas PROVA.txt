@@ -1,0 +1,43 @@
+*questões teóricas:*
+
+1- O que significa a classe Veiculo estar marcada como <<abstract>>? Explique o que isso representa em c#.
+R: A classe Veiculo esta marcada como <<abstract>> porque nada pode ser instanciado diretamente nela, mas as outras classes Carro e Moto podem herdar e modificar os atributos 
+e métodos dela.
+
+2- De acordo com o diagrama, quais são os atributos definidos na classe Veiculo?
+R: Os atributos definidos são: "Marca", "Modelo" e "Ano".
+
+3- Qual é a função do método Buzinar() estar marcado como <<abstract>> na classe Veiculo?
+R: O método buzinar na classe Veiculo tem a função de criar o método e permitir que ele seja modificado em outras classes e que elas possam implementar uma ação. Ja nas classes Carro e Moto a função é implementar um comportamento nele, dizendo o que ele vai executar, ex: Console.WriteLine("Buzina do carro: bibi");.
+
+4- Por que as classes carro e moto precisam implementar o método Buzinar()?
+R: Porque na classe Veiculo o método Buzinar() é abstrato(abstract) e não pode ser instanciado nenhum valor ou ação nele, e nas Classes Carro e Moto é preciso implementar a ação que o método vai retornar, se não ele não retornará nada.
+
+5- No contexto do diagrama, explique o conceito de herança entre Veiculo, Carro e Moto:
+R: Ambas as classes Carro e Moto podem e devem herdar da classe Veiculo pois um Veiculo possui Marca, Modelo e Ano, e Carro e Moto também possuem esses atributos.
+
+6- se um objeto da classe Carro for criado em c#, quais métodos ele poderá utilizar herdados da classe Veiculo?
+R: Todos os métodos que não sejam selados. Porém no diagrama da prova, não tem nem um selado.
+
+7- É possível criar diretamente um objeto da classe Veiculo no C#?
+R: Não, pois a classe Veiculo está com Abstract, então nada pode ser instanciado nessa classe.
+
+8- Explique como o conceito de polimorfismo pode ser aplicado nesse diagrama utilizando as classes Carro e Moto:
+R: O conceito de poliformismo pode ser aplicado com o método Buzinar(), pois cada uma dessas classes vai modificar a ação do método.
+
+
+TEORIA
+
+1- A POO é uma programação baseada em objetos que possuem atributos, dados e métodos, as vantagens desse tipo de programação são organizar melhor o programa, reutilizar arquivos(como classes que podem herdar atributos de outras classes) e também mais fácil de fazer manutenção em um programa.
+
+2- Classe é uma forma de organizar o código, e a função dela é definer os atributos e métodos que um objeto irá executar.
+
+3- Objeto é uma instância de uma classe, e é algo criado a partir dela.
+
+4- A herança permite que uma classe herde atributos e métodos de outra classe, e a vantagem é que podemos reutilizar atributos e objetos de outra classe.
+
+5- Uma classe Abstrata em C# é uma classe que não pode ter nada instanciado dentro dela, e ela deve ser utilizada para outras classes herdarem seus atributos, métodos e instanciar valores dentro da classe abstrata.
+
+6- Uma interface em C# é o que define um conjunto de métodos e propriedades que uma classe deve implementar.
+
+7- A diferença é que a interface pode instanciar dados e atributos, ja uma classe abstrata não pode ter nada instanciado
